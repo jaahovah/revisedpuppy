@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:#d3d3d3;
+    font-family:Arial, sans-serif;
+}
+
+/* Header */
+
+.header{
+    background-color:#2f6fa3;
+    text-align:center;
+    padding:25px;
+}
+
+.header h1{
+    color:white;
+    font-size:32px;
+}
+
+/* Banner */
+
+.banner{
+    width:100%;
+    display:block;
+}
+
+/* Top Puppy Section */
+
+.puppy-row{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:60px;
+}
+
+.puppy-box img{
+    width:250px;
+    height:250px;
+    object-fit:cover;
+}
+
+.missing-box{
+    width:250px;
+    height:250px;
+    background:#ef4f69;
+    color:white;
+    font-size:32px;
+    font-weight:bold;;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    line-height:1.2;
+}
+
+/* More Puppies */
+
+.section-title{
+    text-align:center;
+    font-size:32px;
+    margin:40px 0;
+    color:#333;
+}
+
+.more-puppies{
+    display:flex;
+    justify-content:center;
+    gap:70px;
+    margin-bottom:80px;
+}
+
+.large-puppy img{
+    width:350px;
+    height:350px;
+    object-fit:cover;
+}
+
+/* Footer */
+
+.footer{
+    background-color:#2f6fa3;
+    text-align:center;
+    padding:40px;
+}
+
+.footer h2{
+    color:white;
+    font-size:24px;
+}
